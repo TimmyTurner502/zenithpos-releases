@@ -88,12 +88,13 @@
     <h2>2. Permisos del dispositivo</h2>
     <ul>
       <li><strong>Bluetooth:</strong> únicamente para conectar e imprimir tickets en impresoras térmicas ESC/POS cercanas.</li>
-      <li><strong>Red Wi-Fi / Internet:</strong> opcional para el modo multi-caja en red local (LAN), verificación de licencias y compras mediante Google Play Billing.</li>
+      <li><strong>Red Wi-Fi / Internet:</strong> opcional para el modo multi-caja en red local (LAN), autenticado con una clave por instalación, verificación de licencias y compras mediante Google Play Billing.</li>
     </ul>
 
-    <h2>3. Respaldos manuales</h2>
+    <h2>3. Respaldos manuales cifrados</h2>
     <p>
-      Cuando exportas un respaldo manual, tú decides dónde guardarlo
+      Cuando exportas un respaldo manual (.znp), el archivo se cifra con AES-GCM
+      usando una clave derivada de tu contraseña mediante PBKDF2. Tú decides dónde guardarlo
       (almacenamiento local o tu propia cuenta de Google Drive) y quién tiene acceso a ese archivo.
     </p>
 
